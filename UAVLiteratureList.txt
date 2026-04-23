@@ -1,0 +1,131 @@
+1. Thibbotuwawa A, Bocewicz G, Radzki G, Nielsen P, Banaszak Z. UAV Mission Planning Resistant to Weather Uncertainty. Sensors. 2020; 20(2):515. https://doi.org/10.3390/s20020515
+2. I. Colomina, P. Molina, Unmanned aerial systems for photogrammetry and remote sensing: A review, ISPRS Journal of Photogrammetry and Remote Sensing,
+Volume 92, 2014, Pages 79-97, https://doi.org/10.1016/j.isprsjprs.2014.02.013.
+3. Xinwei Wang, Hai Wang, Hongyun Zhang, Min Wang, Lei Wang, Kaikai Cui, Chen Lu, Yu Ding. A mini review on UAV mission planning. Journal of Industrial and Management Optimization, 2023, 19(5): 3362-3382. doi: 10.3934/jimo.2022089
+4. Wang, G., et al.: The methods of task pre-allocation and reallocation for multi-UAV cooperative reconnaissance mission. IET Collab. Intell. Manuf. e12090 (2023). https://doi.org/10.1049/cim2.12090
+5. Sadaf Javed, Ali Hassan, et al., State-of-the-Art and Future Research Challenges in UAV Swarms, IEEE Internet of Things Journal, Volume: 11, Issue: 11, 2024, DOI: 10.1109/JIOT.2024.3364230
+6. Rajwar, K., Deep, K. & Das, S. An exhaustive review of the metaheuristic algorithms for search and optimization: taxonomy, applications, and open challenges. Artif Intell Rev 56, 13187–13257 (2023). https://doi.org/10.1007/s10462-023-10470-y
+7. Zhenjun Ge, Chengqian Ji, and Binlei Zhang. 2025. A Review of Classic Metaheuristic Optimization Algorithms. In Proceedings of the 2025 6th International Conference on Computer Information and Big Data Applications (CIBDA '25). Association for Computing Machinery, New York, NY, USA, 303–311. https://doi.org/10.1145/3746709.3746761
+8. Abdulaziz Alorf, A survey of recently developed metaheuristics and their comparative analysis, Engineering Applications of Artificial Intelligence,
+Volume 117, Part A, 2023, 105622, ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2022.105622.
+9. Huang G, Hu M, Yang X, Wang X, Wang Y, Huang F. A Review of Constrained Multi-Objective Evolutionary Algorithm-Based Unmanned Aerial Vehicle Mission Planning: Key Techniques and Challenges. Drones. 2024; 8(7):316. https://doi.org/10.3390/drones8070316
+10. Deaconu AM, Udroiu R, Spridon DE. Advances in Cartography, Mission Planning, Path Search, and Path Following for Drones. Drones. 2025; 9(10):677. https://doi.org/10.3390/drones9100677
+11. Wu Q, Su Y, Tan W, Zhan R, Liu J, Jiang L. UAV Path Planning Trends from 2000 to 2024: A Bibliometric Analysis and Visualization. Drones. 2025; 9(2):128. https://doi.org/10.3390/drones9020128
+12. Songhan Zhao, Shimin Gong et al., Exploiting NOMA Transmissions in Multi-UAV-assisted Wireless Networks: From Aerial-RIS to Mode-switching UAVs, URL: https://doi.org/10.48550/arXiv.2412.20484
+13. Meng W, Zhang X, Zhou L, Guo H, Hu X. Advances in UAV Path Planning: A Comprehensive Review of Methods, Challenges, and Future Directions. Drones. 2025; 9(5):376. https://doi.org/10.3390/drones9050376
+14. Jiang, Y., Xu, XX., Zheng, MY. et al. Evolutionary computation for unmanned aerial vehicle path planning: a survey. Artif Intell Rev 57, 267 (2024). https://doi.org/10.1007/s10462-024-10913-0
+15. Alaa D, Abdelmadjid K, Fadhila L. Intelligent path planning algorithms for UAVs: Classification, complexity analysis, hybrid ablation insights, and future directions. Advances in Mechanical Engineering. 2025;17(7). doi:10.1177/16878132251355020
+16. Abro, G. E. M., Ali, Z. A., & Masood, R. J. Synergistic UAV Motion: A Comprehensive Review on Advancing Multi-Agent Coordination. ICCK Transactions on Sensing, Communication, and Control, 1(2), 72-88., 2024, https://doi.org/10.62762/TSCC.2024.211408
+17. M.B. Sushma, Bardia Mashhoodi, Wendy Tan, Kang Liujiang, Qianwen Xu,
+Spatial drone path planning: A systematic review of parameters and algorithms,
+Journal of Transport Geography, Volume 125, 2025, 104209, ISSN 0966-6923,
+https://doi.org/10.1016/j.jtrangeo.2025.104209.
+18. Choi J, Choi Y. Path Planning for Unmanned Aerial Vehicle: A-Star-Guided Potential Field Method. Drones. 2025; 9(8):545. https://doi.org/10.3390/drones9080545
+19. Chen B, Yan J, Zhou Z, Lai R, Lin J. Autonomous Mission Planning for Fixed-Wing Unmanned Aerial Vehicles in Multiscenario Reconnaissance. Sensors. 2025; 25(4):1176. https://doi.org/10.3390/s25041176
+20. Ayvaz, E., Atay, Y. & Babaoğlu, İ. A Cutting-Edge Approach to Multi-UAV Mission Planning Using Enhanced Constraint Satisfaction. J Intell Robot Syst 111, 95 (2025). https://doi.org/10.1007/s10846-025-02279-4
+21. Shijie Yang, Jiateng Yuan, Zhipeng Zhang, Zhibo Chen, Hanchao Zhang, Xiaohui Cui, Multi-UAV Collaborative Mission Planning Method for Self-Organized Sensor Data Acquisition, Computers, Materials and Continua, Volume 81, Issue 1,
+2024, Pages 1529-1563, https://doi.org/10.32604/cmc.2024.055402.
+22. Muhammad Nafees, Tamkeen Syeda, Amjad Ali, Hira Farman, Muhammad Tayyab, An in-depth analysis of UAV path planning, including procedures, algorithms, optimization models, and emerging challenges, MethodsX,
+Volume 16, 2026, 103826, https://doi.org/10.1016/j.mex.2026.103826.
+23. Shangjing Zhang, Application of Artificial Intelligence on UAV Path Planning, Proceedings of the 2025 2nd International Conference on Mechanics, Electronics Engineering and Automation (ICMEEA 2025), Atlantic Press, 2025, DOI: https://doi.org/10.2991/978-94-6463-821-9_104
+24. Bi J, Huang W, Cui M. Research on Real-Time Mission Planning for Multi-UAV. Engineering Proceedings. 2024; 80(1):37. https://doi.org/10.3390/engproc2024080037
+25. Zhang H, Li B, Wang L, Cheng Y, Ding Y, Lu C, Peng H, Wang X. Mission Planning for UAV Swarm with Aircraft Carrier Delivery: A Decoupled Framework. Aerospace. 2025; 12(8):691. https://doi.org/10.3390/aerospace12080691
+26. Oleg Sautenkov, Yasheerah Yaqoot et al., UAV-CodeAgents: Scalable UAV Mission Planning via Multi-Agent ReAct and Vision-Language Reasoning, pre-print arXiv, 2025, URL: https://arxiv.org/abs/2505.07236
+27. Liu C, Lu Y, Xie F, Ji T, Zheng Y. Dynamic Real-Time Multi-UAV Cooperative Mission Planning Method Under Multiple Constraints. Drones. 2026; 10(2):132. https://doi.org/10.3390/drones10020132
+28. Li Y, Chen W, Fu B, Wu Z, Hao L. A Hierarchical Decoupling Task Planning Method for Multi-UAV Collaborative Multi-Region Coverage with Task Priority Awareness. Drones. 2025; 9(8):575. https://doi.org/10.3390/drones9080575
+29. Xinhang Xu, Muqing Cao, et al., A Cost-Effective Cooperative Exploration and Inspection Strategy for Heterogeneous Aerial System, 2024, arXiv: https://arxiv.org/abs/2403.01225
+30. Wu, W., Zhang, L., Le, J. et al. Integrated method for multi-UAV task assignment and trajectory planning with deadlock based on Three-dimensional dubins path. Sci Rep 15, 24152 (2025). https://doi.org/10.1038/s41598-025-09753-x
+31. Kong X, Zhou Y, Li Z and Wang S, Multi-UAV simultaneous target assignment and path planning based on deep reinforcement learning in dynamic multiple obstacles environments. Front. Neurorobot. 17:1302898. 2024, DOI: 10.3389/fnbot.2023.1302898
+32. Lu Q, Qiu Y, Guan C, Wang H, Zhu M, Xu B, Li W, Fan Z. Coordinated Multi-UAV Reconnaissance Scheme for Multiple Targets. Applied Sciences. 2023; 13(19):10920. https://doi.org/10.3390/app131910920
+33. Adoni WYH, Fareedh JS, Lorenz S, Gloaguen R, Madriz Y, Singh A, Kühne TD. Intelligent Swarm: Concept, Design and Validation of Self-Organized UAVs Based on Leader–Followers Paradigm for Autonomous Mission Planning. Drones. 2024; 8(10):575. https://doi.org/10.3390/drones8100575
+34. Li K, Zhu C, Pan X, Xu L, Liu K. A Mission Planning Method for Long-Endurance Unmanned Aerial Vehicles: Integrating Heterogeneous Ground Control Resource Allocation. Drones. 2024; 8(8):385. https://doi.org/10.3390/drones8080385
+35. Meng G, Zhou M, Meng T, Wang B. Enhancing Mission Planning of Large-Scale UAV Swarms with Ensemble Predictive Model. Drones. 2024; 8(8):362. https://doi.org/10.3390/drones8080362
+36. V. U. Castrillo, D. Pascarella, et al., Learning-in-Games Approach for the Mission Planning of Autonomous Multi-Drone Spatio-Temporal Sensing, IEEE Access, vol. 12, pp. 77586-77604, 2024, DOI: 10.1109/ACCESS.2024.3406133.
+37. Oleg Fedorovich, Dmytro Krytskyi et al., Modeling of strike drone missions for conducting wave attacks in conditions of enemy anti-drone actions, Radioelectronic and Computer Systems, 2025, No. 1, pp. 29–43. DOI:10.32620/reks.2025.1.02
+38. Zerrouk I, Salamí E, Barrado C, Hattenberger G, Pastor E. Increasing Automation on Mission Planning for Heterogeneous Multi-Rotor Drone Fleets in Emergency Response. Drones. 2025; 9(12):816. https://doi.org/10.3390/drones9120816
+39. Ella Olsson, Peter Bovet-Emanuel et al., Context-aware mission planning and decentralized execution for heterogeneous teammates in dynamic environments. In Proceedings of the 12th Swedish Aerospace TechnologyCongress (FT2025), Stockholm, Sweden, 2025., DOI:10.3384/wcc215.1191
+40. Alqudsi, Y. and Makaraci, M., Towards Optimal Guidance of Autonomous Swarm Drones in Dynamic Constrained Environments. Expert Systems, 42: e70067. 2025, https://doi.org/10.1111/exsy.70067
+41. Panowicz R, Stecz W. Robust Optimization Models for Planning Drone Swarm Missions. Drones. 2024; 8(10):572. https://doi.org/10.3390/drones8100572
+42. Ngoc, Le, Giang, Vuong Thuy, Linh and Le Ngoc Giang, Optimization of attack coordination decisions for UAVs based on genetic algorithms, World Journal of Advanced Research and Reviews (2024) DOI: https://doi.org/10.30574/wjarr.2024.21.1.0059
+43. Huang, J., Yang, Z. et al. 2024. Multi UAV Cooperative Reconnaissance based on Dynamic Programming VDN Algorithm. Journal of Intelligent Communication. 3, 2 (Sep. 2024), 44–62. DOI:https://doi.org/10.54963/jic.v3i2.238
+44. Xinwei Wang, Xiaohua Gao, et al. Resilient multi-objective mission planning for UAV formation: A unified framework integrating task pre- and re-assignment, Defence Technology, Volume 45, 2025, Pages 203-226, DOI:
+https://doi.org/10.1016/j.dt.2024.08.002.
+45. Lin L, Wang Z et al., A PSO-based energy-efficient data
+collection optimization algorithm for UAV mission planning. PLoS ONE 19(1): e0297066., 2024, https://doi.org/10.1371/journal.pone.0297066
+46. B. Wang, B. Xin, et al., Research on the Messenger UAV Mission Planning Based on Sampling Transformation Algorithm, J. Adv. Comput. Intell. Inform., Vol.28 No.3, pp. 475-483, 2024, DOI: 10.20965/jaciii.2024.p0475
+47. Wei Xie, Ye Tian et al., Visual simulation of UAV mission planning schemes,
+Journal of Physics: Conf. Series, Volume 2820, 3rd International Conference on Aerospace, Aerodynamics and Mechatronics Engineering, 2024, 
+DOI 10.1088/1742-6596/2820/1/012008
+48. Tyshchenko, A., & Stopochkina, I. (2025). Design of a simulation tool for planning UAV mission success under combat constraints. Eastern-European Journal of Enterprise Technologies, 5(9 (137), 14–26. https://doi.org/10.15587/1729-4061.2025.340918
+49. Oleg Sautenkov et al., UAV-VLA: Vision-Language-Action System for Large Scale Aerial Mission Generation, 2025, URL: 
+https://doi.org/10.48550/arXiv.2501.05014
+50. Md Safwan Mondal, Subramanian Ramasamy et al., How to Coordinate UAVs and UGVs for Efficient Mission Planning? Optimizing Energy-Constrained Cooperative Routing with a DRL Framework, 2025, URL: https://doi.org/10.48550/arXiv.2504.21111
+51. Han Z, Guo W. Dynamic UAV Task Allocation and Path Planning with Energy Management Using Adaptive PSO in Rolling Horizon Framework. Applied Sciences. 2025; 15(8):4220. https://doi.org/10.3390/app15084220
+52. Gao J, Jia L, Kuang M, Shi H, Zhu J. An End-to-End Solution for Large-Scale Multi-UAV Mission Path Planning. Drones. 2025; 9(6):418. https://doi.org/10.3390/drones9060418
+53. Airlangga G, Sukwadi R, Basuki WW, Sugianto LF, Nugroho OIA, Kristian Y, Rahmananta R. Adaptive Path Planning for Multi-UAV Systems in Dynamic 3D Environments: A Multi-Objective Framework. Designs. 2024; 8(6):136. https://doi.org/10.3390/designs8060136
+54. Zhou X, Shi G, Zhang J. Improved Grey Wolf Algorithm: A Method for UAV Path Planning. Drones. 2024; 8(11):675. https://doi.org/10.3390/drones8110675
+55. I.Ostroumov, D.Tkachuk, O.Kyzymchuk, Effective mission planning for fixed-wing Unmanned Aerial Vehicle, CMSE’25: International Workshop on Computational Methods in Systems Engineering, 2025, URL: https://ceur-ws.org/Vol-3981/paper07.pdf
+56. А.С. Новіченко, А.В. Артьомова, Проблеми та задачі планування маршрутів польотів безпілотних літальних апаратів для підвищення ефективності пошуку об’єктів, Системи обробки інформації, 2024, випуск 2 (177), DOI:10.30748/soi.2024.177.04
+57. D. Datsko, F. Nekovar, R. Penicka and M. Saska, "Energy-Aware Multi-UAV Coverage Mission Planning With Optimal Speed of Flight," in IEEE Robotics and Automation Letters, vol. 9, no. 3, pp. 2893-2900, 2024, DOI: 10.1109/LRA.2024.3358581
+58. Fan X, Li H, Chen Y, Dong D. A Path-Planning Method for UAV Swarm under Multiple Environmental Threats. Drones. 2024; 8(5):171. https://doi.org/10.3390/drones8050171
+59. G. Airlangga, “Enhancing UAV Navigation in Dynamic Environments: A Detailed Integration of Fick’s Law Algorithm for Optimal Pathfinding in Complex Terrains, Buletin Ilmiah Sarjana Teknik Elektro, vol. 5, no. 4, pp. 592–598, 2024, DOI: 10.12928/biste.v5i4.9697
+60. Jiaqi Guo, Yefei Yin et al., Autonomous planning method for intelligent UAV swarm flight path based on swarm policy, Proceedings Volume 13071, International Conference on Mechatronic Engineering and Artificial Intelligence (MEAI 2023); 1307146 (2024) DOI: https://doi.org/10.1117/12.3025510
+61. Tinoco, Claudiney R.; Travencolo, Bruno A. N. et al., Autonomous and Cooperative Pathfinding Technique for Swarms of Unmanned Aerial Vehicles in Dynamic Environments, Conference: Anais Estendidos do Simpósio Brasileiro de Robótica e Workshop de Robótica na Educação, 2025, DOI:10.5753/sbrlars_estendido.2025.248135
+62. Cui, Z., Research on a SAC-Based Algorithm for UAV Autonomous Navigation and Obstacle Avoidance . Frontiers in Computing and Intelligent Systems, 14(1), 42-48., 2025, DOI: https://doi.org/10.54097/yd2nna39
+63. Nouhaila Innan, Muhammad Kashif et al., QUAV: Quantum-Assisted Path Planning and Optimization for UAV Navigation with Obstacle Avoidance, arXiv:2508.21361, 2025, URL: https://doi.org/10.48550/arXiv.2508.21361
+64. Zhang, Y., Nie, Y., and Liu, Y.: UAV Path Planning Based on GeoSOT Grid and JPS3D Optimized Algorithm, Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci., XLVIII-4/W14-2025, 421–427, 2025, https://doi.org/10.5194/isprs-archives-XLVIII-4-W14-2025-421-2025
+65. Wang Z, Zhang Z, Dou W, Hu G, Zhang L, Zhang M. Extending Conflict-Based Search for Optimal and Efficient Quadrotor Swarm Motion Planning. Drones. 2024; 8(12):719. https://doi.org/10.3390/drones8120719
+66. Xu, Z., Wang, Z., Liu, R. et al. Efficient multi-UAV path planning in dynamic and complex environments using hybrid polar lights optimization. J. King Saud Univ. Comput. Inf. Sci. 37, 125 (2025). https://doi.org/10.1007/s44443-025-00139-7
+67. Yuekun Sun, He Li, et al., A multi-unmanned aerial vehicle fast path-planning method based on non-rigid hierarchical discrete grid voxel environment modeling,
+International Journal of Applied Earth Observation and Geoinformation,
+Volume 116, 2023, 103139, https://doi.org/10.1016/j.jag.2022.103139.
+68. Mirko Baglioni, Apurva Patil et al., Achieving multi-UAV best viewpoint coordination in obstructed environments, 2024, arXiv:2410.08602,
+https://doi.org/10.48550/arXiv.2410.08602
+69. S. Feng, L. Zeng et al., Multi-UAVs Collaborative Path Planning in the Cramped Environment in IEEE/CAA Journal of Automatica Sinica, vol. 11, no. 2, pp. 529-538, 2024, doi: 10.1109/JAS.2023.123945
+70. Qi, Y., Jiang, H., Huang, G. et al. Multi-UAV path planning considering multiple energy consumptions via an improved bee foraging learning particle swarm optimization algorithm. Sci Rep 15, 14755 (2025). https://doi.org/10.1038/s41598-025-99001-z
+71. Adam MS, Abdullah NF, Abu-Samah A, Amodu OA, Nordin R. Advanced Path Planning for UAV Swarms in Smart City Disaster Scenarios Using Hybrid Metaheuristic Algorithms. Drones. 2025; 9(1):64. https://doi.org/10.3390/drones9010064
+72. Fu, S., Li, K., Huang, H. et al. Red-billed blue magpie optimizer: a novel metaheuristic algorithm for 2D/3D UAV path planning and engineering design problems. Artif Intell Rev 57, 134 (2024). https://doi.org/10.1007/s10462-024-10716-3
+73. B. Schnitzler et al., Hazard-Time Optimal Path Planning for Collaborative Air and Sea Drones, OCEANS 2024 - Halifax, Halifax, NS, Canada, 2024, pp. 1-10, doi: 10.1109/OCEANS55160.2024.10753934. 
+74. Zhang Y, Zong J, Gao X, Hou Z. An Efficient Trajectory Planning Method for High-Speed Interception of Invasive Drones. Applied Sciences. 2024; 14(16):7030. https://doi.org/10.3390/app14167030
+75. Xu G, A comparative study of drones path planning and bezier curve optimization based on multi-strategy search algorithm. PLoS One 20(7): e0326633., 2025, https://doi.org/10.1371/journal.pone.0326633
+76. Fei C, Lu Z, Jiang W. Heuristic Optimization-Based Trajectory Planning for UAV Swarms in Urban Target Strike Operations. Drones. 2024; 8(12):777. https://doi.org/10.3390/drones8120777
+77. Cheng, Q.; Zhang, Z.; Du, Y.; Li, Y. Research on Particle Swarm Optimization-Based UAV Path Planning Technology in Urban Airspace. Drones 2024, 8, 701. https://doi.org/10.3390/drones8120701
+78. He, Y., Hou, T. & Wang, M. A new method for unmanned aerial vehicle path planning in complex environments. Sci Rep 14, 9257 (2024). https://doi.org/10.1038/s41598-024-60051-4
+79. Zhang W, Li J et al., (2024) Algorithm for UAV path planning in high obstacle density environments: RFA-star. Front. Plant Sci. 15:1391628. doi: 10.3389/fpls.2024.1391628
+80. Ben Niu, Yongjin Wang, et al., Path planning for unmanned aerial vehicles in complex environment based on an improved continuous ant colony optimisation, Computers and Electrical Engineering, Volume 123, Part A, 2025, 110034,
+ISSN 0045-7906, https://doi.org/10.1016/j.compeleceng.2024.110034
+81. Rocha, L.G.S., Caldas, K.A.Q., Terra, M.H. et al. Dynamic Q-planning for online UAV path planning in unknown and complex environments. Int J Intell Robot Appl 9, 1654–1674 (2025). https://doi.org/10.1007/s41315-025-00457-z
+82. Orest Kochan, Li, Zhicheng, et al., Multi-UAV 3D path planning based on improved sparrow search algorithm doors-2025: 5th Edge Computing Workshop, 2025, URL: https://ceur-ws.org/Vol-3943/paper18.pdf
+83. Xu, L., Xi, M., Gao, R. et al. Dynamic path planning of UAV with least inflection point based on adaptive neighborhood A* algorithm and multi-strategy fusion. Sci Rep 15, 8563 (2025). https://doi.org/10.1038/s41598-025-92406-w
+84. Su, Wenjia, Gao, Min, Gao, Xinbao, Xuan, Zhaolong, Enhanced Multi-UAV Path Planning in Complex Environments With Voronoi-Based Obstacle Modelling and Q-Learning, International Journal of Aerospace Engineering, 2024, 5114696, 14 pages, 2024. https://doi.org/10.1155/2024/5114696
+85. Zong, Z., Li, D., Dong, X. et al. Risk-Aware Enabled Path Planning for Drones Flight in Unknown Environment. J Intell Robot Syst 111, 47 (2025). https://doi.org/10.1007/s10846-025-02243-2
+86. Mu, L., Liu, W., Wang, H. et al. Research of UAV 3D path planning based on improved Dwarf mongoose algorithm with multiple strategies. Sci Rep 15, 26979 (2025). https://doi.org/10.1038/s41598-025-11492-y
+87. Jia, C., He, L., Liu, D. et al. Path planning and engineering problems of 3D UAV based on adaptive coati optimization algorithm. Sci Rep 14, 30717 (2024). https://doi.org/10.1038/s41598-024-76545-0
+88. Liu, C., Zhang, D. & Li, W. A global dynamic evolution snow ablation optimizer for unmanned aerial vehicle path planning under space obstacle threat. Sci Rep 14, 29876 (2024). https://doi.org/10.1038/s41598-024-81100-y
+89. He, Y., Wang, M. An improved chaos sparrow search algorithm for UAV path planning. Sci Rep 14, 366 (2024). https://doi.org/10.1038/s41598-023-50484-8
+90. Wu, M., Li, G., Liao, J. et al. Multi-strategy hybrid adaptive dung beetle optimization for UAV photogrammetric 3D path planning under complex constraints. Sci Rep 15, 15088 (2025). https://doi.org/10.1038/s41598-025-98563-2
+91. Feng, L., Liu, H., He, Z. et al. Multi-strategy secretary bird optimization algorithm for UAV path planning in complex environment. Sci Rep 16, 101 (2026). https://doi.org/10.1038/s41598-025-28822-9
+92. Deng, J., Zhang, H., Zhang, Y. et al. UAV Trajectory optimization method based on improved grey wolf optimizer with hybrid strategy. J. King Saud Univ. Comput. Inf. Sci. 38, 69 (2026). https://doi.org/10.1007/s44443-025-00415-6
+93. Chen, J., Chen, Y., Nie, R. et al. Application of improved grey wolf model in collaborative trajectory optimization of unmanned aerial vehicle swarm. Sci Rep 14, 17321 (2024). https://doi.org/10.1038/s41598-024-65383-9
+94. Zuhao Teng, Qian Dong et al., An Improved Grey Wolf Optimizer Inspired by Advanced Cooperative Predation for UAV Shortest Path Planning, pre-print arXiv, 2025, https://doi.org/10.48550/arXiv.2506.03663
+95. Lei Chen, Li Zhang, UAV trajectory planning method based on improved Grey Wolf algorithm and its improvement research, Proceedings Volume 13550, Second International Conference on Big Data, Computational Intelligence, and Applications (BDCIA 2024); 135501U (2025) https://doi.org/10.1117/12.3059236
+96. Li Z, Bai Z, Hou B. Grey Wolf Optimizer Based on Variable Population and Strategy for Moving Target Search Using UAVs. Drones. 2025; 9(9):613. https://doi.org/10.3390/drones9090613
+97. Liu J, He Y, Shen B, Wang J, Wang P, Zhang G, Zhuang X, Chen R, Luo W. A Q-Learning Crested Porcupine Optimizer for Adaptive UAV Path Planning. Machines. 2025; 13(7):566. https://doi.org/10.3390/machines13070566
+98. Farooq, F., Ali, Z.A., Shafiq, M. et al. Intelligent Planning of UAV Flocks via Transfer Learning and Multi-objective Optimization. Arab J Sci Eng 50, 16089–16106 (2025). https://doi.org/10.1007/s13369-025-10064-6
+99. Hongzong Li et al., Balancing Efficiency and Fairness: An Iterative Exchange Framework for Multi-UAV Cooperative Path Planning, pre-print arXiv, 2025, 
+https://doi.org/10.48550/arXiv.2512.00410
+100. Huang Z, Jiang C, Shen C, Liu B, Huang T, Zhang M. A Hybrid Dynamic Path-Planning Method for Obstacle Avoidance in Unmanned Aerial Vehicle-Based Power Inspection. World Electric Vehicle Journal. 2025; 16(1):22. https://doi.org/10.3390/wevj16010022
+101. Chang X, Ye L, Ma L, Chen S. Research on Hybrid Path Planning Algorithms for UAVs in Complex Environments. EAI Endorsed Scal Inf Syst. 2025, DOI: https://doi.org/10.4108/eetsis.8974
+102. Xi Chen, Jun Tang et al., Collaborative Path Planning Method for Multi-UAV Cooperative Delivery Mission Based on HGPSO Algorithm. In 2024 10th International Conference on e-Society, e-Learning and e-Technologies (ICSLT) (ICSLT 2024), 2024, https://doi.org/10.1145/3678610.3678621
+103. Ing-Chau Chang et al., A Time and Energy Efficient Multi-UAV Coverage Planning for the Search and Rescue Mission under Wind fields, International Journal of Environmental Engineering and Development, 2024, DOI: 10.37394/232033.2024.2.21
+104. Liu, G., Tang, Y., Tan, Z. et al. A multi-stage optimization strategy for multi-UAV path planning in complex urban 3D environments with obstacle avoidance. Complex Intell. Syst. 12, 17 (2026). https://doi.org/10.1007/s40747-025-02159-2
+105. Rosas-Carrillo AS, Solís-Santomé A, et al., UAV Path Planning Using an Adaptive Strategy for the Particle Swarm Optimization Algorithm. Drones. 2025; 9(3):170. https://doi.org/10.3390/drones9030170
+106. Zhu, X.; Jia, C. et al., An Enhanced Artificial Lemming Algorithm and Its Application in UAV Path Planning. Biomimetics 2025, 10,
+377. https://doi.org/10.3390/biomimetics10060377
+107. Semenov , S. ., Jian , Y. ., Jiang , H. ., Chernykh , O. ., & Binkovska , A. . (2025). Mathematical model of intelligent UAV flight path planning. Advanced Information Systems, 9(1), 49–61. https://doi.org/10.20998/2522-9052.2025.1.06
+108. L. Zhai, H. Wu, L. Lai and Z. Gao, Intelligent Optimization Algorithms for Multi-UAV Path Planning: A Comprehensive Review, in IEEE Access, vol. 13, pp. 101106-101130, 2025, doi: 10.1109/ACCESS.2025.3577598
+109. Jin, T., Zhu, Y. Intelligent multi-UAV path planning in complex environments: a hybrid optimization approach with direction-assisted search and adaptive refinement. J. King Saud Univ. Comput. Inf. Sci. 38, 10 (2026). https://doi.org/10.1007/s44443-025-00398-4
+110. Shanmugaraja M, Thangamuthu M, Ganesan S. Hybrid Path Planning Algorithm for Autonomous Mobile Robots: A Comprehensive Review. Journal of Sensor and Actuator Networks. 2025; 14(5):87. https://doi.org/10.3390/jsan14050087
+111. Shafique F, Fakhar MS, Rasool A, Kashif SAR. Analyzing the performance of metaheuristic algorithms in speed control of brushless DC motor: Implementation and statistical comparison. PLoS One. 2024;19(10):e0310080. doi: 10.1371/journal.pone.0310080
+
